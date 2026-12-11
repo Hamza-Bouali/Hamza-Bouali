@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hamza%20Bouali&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20%26%20AI%20Engineer&descSize=22&descAlignY=60" alt="Hamza Bouali banner" width="100%"/>
+<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hamza%20Bouali&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20%26%20AI%20Engineer&descSize=22&descAlignY=60](https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&section=header&reversal=false&text=Input+text&textBg=false&fontSize=70&fontAlign=50&fontAlignY=50&rotate=0&strokeWidth=0&descSize=20&descAlign=50&descAlignY=60)" alt="Hamza Bouali banner" width="100%"/>
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1200&color=00D4AA&center=true&vCenter=true&width=720&lines=Pipelines+that+can+be+rerun+safely;RAG+%2B+agents+that+actually+ship;Medallion+architectures%2C+Bronze+to+Gold;6+hours+down+to+40+minutes;Based+in+Rabat+%2F+Casablanca%2C+Morocco" alt="Typing animation" /></a>
 
