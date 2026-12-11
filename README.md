@@ -2,7 +2,7 @@
 
 # Hamza Bouali
 
-**Software & Data Engineer** · Rabat, Morocco
+**Data & AI Engineer** · Rabat / Casablanca, Morocco
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-hamza--bouali.me-000000?style=flat-square&logo=react&logoColor=white)](https://hamza-bouali.me)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Hamza%20Bouali-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hamza-bouali-4b11861a1/)
@@ -16,7 +16,7 @@
 
 ## About Me
 
-Recent engineering graduate in Knowledge Engineering and Data Science, passionate about building data pipelines and full-stack, AI-powered products. Hands-on experience across ETL/ELT, data warehousing, visualization, and NLP, as well as full-stack development and AI integration (LLMs, RAG, agents). Immediately available for new opportunities.
+Data & AI Engineer with experience building backend, data, and AI-driven systems. Strong Python background with hands-on work on APIs, AI applications, data pipelines, and system integrations. I build AI-powered applications with Gemini, LangChain, RAG, embeddings, vector search, and conversational agents, as well as React/TypeScript business applications. Experienced in PostgreSQL, Oracle, Docker, cloud services, and performance optimization, including an **89% reduction in pipeline execution time**. Engineering graduate of ESI Rabat, with a strong interest in AI-native software development and developer productivity.
 
 ---
 
@@ -24,20 +24,32 @@ Recent engineering graduate in Knowledge Engineering and Data Science, passionat
 
 | Period | Degree | Institution |
 |---|---|---|
-| 2023 – 2026 | **Data Engineering Degree (Diplôme d'Ingénieur)** | École des Sciences de l'Information (ESI), Rabat |
+| 2023 – 2026 | **Engineering Degree — Data & Software Systems** | École des Sciences de l'Information (ESI), Rabat |
 | 2021 – 2023 | **CPGE — Mathematics & Physics** | CPGE Mohammed VI, Kenitra |
 | 2021 | **Baccalaureate in Mathematical Sciences (Option B)** | High school, Rabat |
 
-> ESI curriculum: Artificial Intelligence · Machine Learning · Deep Learning · Big Data · Cloud Computing · DevOps · Software Engineering
+> ESI focus areas: Software Engineering · Data Engineering · Machine Learning · Databases · Distributed Systems · Cloud Computing · Web Development
 
 ---
 
 ## 💼 Professional Experience
 
-### 🔵 Data Engineer — *Veolia | Software Solutions*, Rabat *(Feb 2026 – Aug 2026)*
-- Built and maintained an on-premise, multi-tenant data factory using **Meltano, dbt, and Podman**
-- Ingested 807+ tables and 58M+ rows (20 GB), reducing processing time by **89%**
-- Translated functional specifications into technical data models, working with architects and business stakeholders in Agile delivery
+### 🟡 Venture Studio Data & AI Associate — *GENESIS Founders*, Casablanca *(Dec 2026 – Present)*
+- Structure and maintain the venture studio's data repositories, ensuring data quality
+- Build dashboards to track opportunities, portfolio startups, and key performance indicators
+- Develop knowledge bases, RAG pipelines, and AI assistants or agents
+- Support technical teams and startup CTOs in building AI-powered prototypes, demos, and MVPs
+- Prepare and structure data, then evaluate AI models, APIs, and tools
+- Deploy prototypes and document technical decisions, data, and results
+- Automate internal workflows using no-code/low-code tools, APIs, and AI assistants
+- Monitor emerging tools, models, and best practices in Data & AI
+
+### 🔵 Data / Software Engineering Intern — *Veolia Software Solutions*, Rabat *(Feb 2026 – Aug 2026)*
+- Migrated and refactored **807 Silver dbt models** from Microsoft Fabric to PostgreSQL, adapting business logic for an on-premise data platform
+- Built reusable **Python/Meltano ingestion connectors** for Oracle and PostgreSQL sources, supporting incremental loads and reconciliation
+- Redesigned ingestion and reconciliation with **parallel processing**, cutting execution time from ~6 hours to 40 minutes (**89% faster**)
+- Implemented **idempotent load and merge strategies** so recurring ingestion jobs can be rerun safely
+- Containerized data services with Docker and Podman; worked across Bronze, Silver, and Gold layers in an Agile team
 
 ### 🟣 Data & AI Engineer — Freelance — *OBG Incub*, Rabat *(Jul 2023 – Nov 2025)*
 - Developed full-stack features for external clients: Next.js frontend and backend logic for AI-powered services
@@ -48,23 +60,44 @@ Recent engineering graduate in Knowledge Engineering and Data Science, passionat
 - Built a pipeline extracting and consolidating data from 5 internal systems (14 GB)
 - Designed a self-serve dashboard adopted by 9 stakeholders, saving 2 hours per day
 
-### 🟢 Data Engineer Intern — *AiLand*, Rabat *(Jul 2024)*
-- Cleaned, transformed, and analyzed large-scale social media data
-- Contributed to fine-tuning NLP models for localized social listening in Morocco
+### 🟢 AI & Deep Learning Intern — *AiLand*, Rabat *(Jan 2024)*
+- Developed NLP workflows for **Moroccan Arabic sentiment analysis** across Arabic- and Latin-script social media text
+- Contributed to a social-listening dashboard: sentiment, keyword extraction, language identification, opinion mining, and hate-speech detection
+- Prepared and analyzed multilingual, unstructured text with deep-learning models to turn social content into actionable signals
 
 ---
 
 ## 🚀 Projects
 
-### [MemorAI](https://memorai.tech) — Multi-Agent & Multi-Modal Data Management Chatbot *(2025)*
-> Intelligent chatbot integrated with WhatsApp, capable of querying and managing multimedia data (text, image, audio, video); validated with 51 test users
+### [MemorAI](https://memorai.tech) — AI-Powered Conversational Assistant *(2025)*
+> FastAPI conversational assistant for text, URLs, PDFs, images, search queries, and reminders; integrated with WhatsApp and validated with 51 test users
 
-- Multi-agent architecture with **LangChain / LangGraph** for task distribution, orchestration, and contextual persistence
-- RAG system powered by **Qdrant** for semantic search, vector indexing, and conversational grounding
-- Scalable and secure data pipelines on **AWS (S3, DynamoDB, Lambda)** — ingestion, storage, transformation, monitoring
-- Multi-turn conversational context with OpenAI APIs for NLU and data synthesis
+- Integrated **Gemini** and **LangChain** for contextual responses, intent handling, and retrieval-based question answering
+- Document chunking, embeddings, and **FAISS / Qdrant** retrieval, with conversation history for multi-turn context
+- **Twilio** and **AWS S3** integrations for messaging and media storage
 
-**Stack:** Django REST · AWS · Qdrant · LangChain · OpenAI API · GitHub Actions
+**Stack:** Python · FastAPI · Gemini · LangChain · Qdrant · FAISS · Twilio · AWS S3
+
+---
+
+### SmartLinee — Business Operations Web Application *(2025)*
+> React/TypeScript app for users, orders, leads, billing, support, dashboards, and AI-agent management
+
+- Protected routing, authentication state, reusable components, Redux state management, and Django API integration
+- Operational dashboards and a reusable UI component library built with Webpack/Vite, Storybook, Tailwind CSS, and Material UI
+
+**Stack:** React · TypeScript · Redux · Webpack · Vite · Axios · Firebase · Storybook
+
+---
+
+### Spotter — Fuel Station Route Planning API *(2025)*
+> Django REST API that finds fuel stations along planned driving routes
+
+- Geospatial distance calculations and route-based filtering
+- Import and normalization workflows for thousands of station records, including duplicate handling and location processing
+- Integration with geocoding and external mapping services
+
+**Stack:** Python · Django · REST API · Geospatial Processing · PostgreSQL / SQLite
 
 ---
 
@@ -72,8 +105,8 @@ Recent engineering graduate in Knowledge Engineering and Data Science, passionat
 > End-to-end data pipeline based on the Medallion architecture
 
 - Extracted, processed, and analyzed data from clients' on-premises databases (~900 tables, 20 GB per client)
-- Leveraged Microsoft Fabric's unified platform — Lakehouse, OneLake, Data Pipelines, Dataflow Gen2 — to structure Bronze, Silver, and Gold layers
-- Configured JDBC-based connectivity for secure ingestion, refreshing 3x/day (40 min full load, 5 min incremental)
+- Used Microsoft Fabric's unified platform — Lakehouse, OneLake, Data Pipelines, Dataflow Gen2 — to structure Bronze, Silver, and Gold layers
+- JDBC-based connectivity for secure ingestion, refreshing 3x/day (40 min full load, 5 min incremental)
 
 **Stack:** Microsoft Fabric · Lakehouse · OneLake · JDBC
 
@@ -83,8 +116,8 @@ Recent engineering graduate in Knowledge Engineering and Data Science, passionat
 > End-to-end ETL pipeline into a star-schema OLAP warehouse
 
 - Moved ~50 GB of NYC Green Taxi trip data into dimension and fact tables optimized for analytics
-- Configured an Apache Airflow DAG with monthly scheduling, automated data validation, and automatic schema creation
-- Optimized for scale with chunked inserts, connection pooling, and indexing; automated backfill across 71+ months of historical data, with full pipeline runs completing in ~5 minutes
+- Apache Airflow DAG with monthly scheduling, automated data validation, and automatic schema creation
+- Chunked inserts, connection pooling, and indexing; automated backfill across 71+ months of history, with full runs completing in ~5 minutes
 
 **Stack:** Apache Airflow · Spark · Python · SQL
 
@@ -94,10 +127,10 @@ Recent engineering graduate in Knowledge Engineering and Data Science, passionat
 > [Source](https://github.com/Hamza-Bouali/NYC-DATABRICKS) — Databricks migration of the on-premises NYC Taxi pipeline into governed lakehouse data products for fleet operations, finance, and compliance
 
 - Rebuilt the pipeline on **Databricks + Unity Catalog**, using **Auto Loader** for incremental ingestion into a Bronze/Silver/Gold/Quarantine medallion architecture on **Delta Lake**
-- Implemented data-quality rules (invalid timestamps, zero-distance trips, duplicate business keys, negative fares) with quarantine tables for auditability instead of silent data loss
-- Built Gold dimensional models (zone, date) and daily borough performance metrics via **Databricks SQL Warehouses**
-- Deployed and orchestrated jobs with **Databricks Asset Bundles**, replacing the original Docker/Terraform-based on-premises setup
-- Published 3 AI/BI dashboards (Fleet Operations, Financial Performance, Compliance & Quality) consumed by distinct business stakeholders
+- Data-quality rules (invalid timestamps, zero-distance trips, duplicate business keys, negative fares) with quarantine tables for auditability instead of silent data loss
+- Gold dimensional models (zone, date) and daily borough performance metrics via **Databricks SQL Warehouses**
+- Deployed and orchestrated with **Databricks Asset Bundles**, replacing the original Docker/Terraform-based on-premises setup
+- Published 3 AI/BI dashboards (Fleet Operations, Financial Performance, Compliance & Quality)
 
 **Stack:** Databricks · Unity Catalog · Delta Lake · Auto Loader · Databricks SQL · Databricks Asset Bundles · PySpark
 
@@ -107,8 +140,8 @@ Recent engineering graduate in Knowledge Engineering and Data Science, passionat
 > End-to-end streaming data platform for live market analytics
 
 - Ingested live BTC-USD prices into **Apache Kafka**, processed with **Spark Structured Streaming** for per-batch model training
-- Developed a FastAPI backend (API + interactive Streamlit dashboard) exposing real-time model metrics and batch predictions
-- Orchestrated a multi-container architecture (Kafka, Zookeeper, Spark, dashboard, API) with Docker Compose, with monitoring and metrics persistence
+- FastAPI backend and interactive Streamlit dashboard exposing real-time model metrics and batch predictions
+- Multi-container architecture (Kafka, Zookeeper, Spark, dashboard, API) with Docker Compose, monitoring, and metrics persistence
 
 **Stack:** Kafka · Spark · FastAPI · Streamlit · Docker Compose
 
@@ -117,10 +150,10 @@ Recent engineering graduate in Knowledge Engineering and Data Science, passionat
 ### Banking BI System & Data Warehouse *(2024)*
 > Enterprise data warehouse and analytics platform for banking operations
 
-- Designed and implemented a **star schema** Data Warehouse on SQL Server
-- Built ETL processes with **SSIS** for ingestion and transformation of complex banking data
-- Created interactive **Power BI** dashboards with business KPIs and predictive insights
-- Optimized DirectQuery / Import connections between Power BI and SQL Server for real-time analytics
+- **Star schema** Data Warehouse on SQL Server
+- ETL processes with **SSIS** for ingestion and transformation of complex banking data
+- Interactive **Power BI** dashboards with business KPIs and predictive insights
+- Optimized DirectQuery / Import connections between Power BI and SQL Server
 
 **Stack:** SQL Server · SSIS · Power BI · Python
 
@@ -131,62 +164,83 @@ Recent engineering graduate in Knowledge Engineering and Data Science, passionat
 
 - **6 ML models**: Linear Regression, Logistic Regression, KNN, Decision Trees, Random Forest, SVM
 - **4 DL architectures**: MLP, CNN, RNN, Autoencoder
-- Complete backpropagation and optimization algorithms implemented from scratch
-- Evaluated on real datasets with comprehensive performance metrics
+- Backpropagation and optimization algorithms implemented from scratch, evaluated on real datasets
 
 ---
 
 ## 🛠️ Technical Skills
 
-### Data Engineering & Pipelines
+### Languages
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/SQL%20%2F%20T--SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+
+### Data Engineering & Pipelines
 ![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apache-airflow&logoColor=white)
 ![Apache Kafka](https://img.shields.io/badge/Kafka-231F20?style=flat-square&logo=apache-kafka&logoColor=white)
 ![PySpark](https://img.shields.io/badge/Spark%20%2F%20PySpark-E25A1C?style=flat-square&logo=apache-spark&logoColor=white)
+![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
+![Meltano](https://img.shields.io/badge/Meltano-311772?style=flat-square)
 ![Kestra](https://img.shields.io/badge/Kestra-1A1A1A?style=flat-square)
 ![ETL/ELT](https://img.shields.io/badge/ETL%20%2F%20ELT-FF6B6B?style=flat-square)
-![SQL](https://img.shields.io/badge/SQL%20Advanced-4479A1?style=flat-square&logo=postgresql&logoColor=white)
-![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
 ![Hadoop](https://img.shields.io/badge/Hadoop%20%2F%20Hive-FF6200?style=flat-square&logo=apachehadoop&logoColor=white)
 
-### Databases & Storage
+### Databases & Warehouses
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
+![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
+![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-13AA52?style=flat-square&logo=mongodb&logoColor=white)
-![SQL Server](https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoft-sql-server&logoColor=white)
 ![Redshift](https://img.shields.io/badge/AWS%20Redshift-527FFF?style=flat-square)
 ![Azure DW](https://img.shields.io/badge/Azure%20Data%20Warehouse-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
 ![Neo4j](https://img.shields.io/badge/Neo4j-008CC1?style=flat-square&logo=neo4j&logoColor=white)
 
-### Cloud & Infrastructure
-![AWS](https://img.shields.io/badge/AWS%20(EC2%2C%20S3%2C%20Lambda%2C%20RDS%2C%20Glue)-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
-![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
-![Databricks](https://img.shields.io/badge/Databricks-FF3621?style=flat-square&logo=databricks&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker%20%2F%20Compose-2496ED?style=flat-square&logo=docker&logoColor=white)
-![AWS ECS](https://img.shields.io/badge/AWS%20ECS-FF9900?style=flat-square)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-4285F4?style=flat-square&logo=github-actions&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux%20%2F%20Bash-FCC624?style=flat-square&logo=linux&logoColor=black)
-
-### ML & AI
-![LLM](https://img.shields.io/badge/LLMs%20(LLaMA%2C%20GPT)-412991?style=flat-square)
+### AI & ML
+![Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain%20%2F%20LangGraph-1C3C3C?style=flat-square)
+![RAG](https://img.shields.io/badge/RAG%20%26%20AI%20Agents-412991?style=flat-square)
+![Qdrant](https://img.shields.io/badge/Qdrant%20%2F%20FAISS-DC244C?style=flat-square)
+![LLM](https://img.shields.io/badge/LLMs%20(Gemini%2C%20GPT%2C%20LLaMA)-412991?style=flat-square)
+![Transformers](https://img.shields.io/badge/Transformers%20%2F%20NLP-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white)
+
+### Backend & APIs
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
+![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![REST](https://img.shields.io/badge/REST%20APIs%20%2F%20Pydantic-005571?style=flat-square)
+
+### Frontend
+![React](https://img.shields.io/badge/React%20%2F%20Next.js-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Redux](https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite%20%2F%20Webpack-646CFF?style=flat-square&logo=vite&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+![Material UI](https://img.shields.io/badge/Material%20UI-007FFF?style=flat-square&logo=mui&logoColor=white)
+![Storybook](https://img.shields.io/badge/Storybook-FF4785?style=flat-square&logo=storybook&logoColor=white)
+
+### Cloud, DevOps & Integrations
+![AWS](https://img.shields.io/badge/AWS%20(EC2%2C%20S3%2C%20Lambda%2C%20RDS%2C%20Glue%2C%20ECS)-232F3E?style=flat-square&logo=amazon-aws&logoColor=white)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft%20Fabric-0078D4?style=flat-square&logo=microsoft-azure&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker%20%2F%20Podman-2496ED?style=flat-square&logo=docker&logoColor=white)
+![Azure DevOps](https://img.shields.io/badge/Azure%20DevOps-0078D7?style=flat-square&logo=azure-devops&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-4285F4?style=flat-square&logo=github-actions&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Twilio](https://img.shields.io/badge/Twilio-F22F46?style=flat-square&logo=twilio&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux%20%2F%20Bash-FCC624?style=flat-square&logo=linux&logoColor=black)
 
 ### Visualization & BI
 ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=power-bi&logoColor=black)
 ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square&logo=tableau&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![SSIS](https://img.shields.io/badge/SSIS-CC2927?style=flat-square)
-
-### Backend & Full-Stack Development
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
-![React](https://img.shields.io/badge/React%20%2F%20Next.js-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 
 ---
 
@@ -198,7 +252,7 @@ Recent engineering graduate in Knowledge Engineering and Data Science, passionat
 | Data Science | Data Science Core Designer Certificate |
 | Machine Learning | Supervised Machine Learning — *Stanford / Coursera* |
 | Python | Python Data Associate — *DataCamp* |
-| Big Data | Databricks Fundamentals (preparing Databricks Data Engineering Associate) |
+| Big Data | Databricks Fundamentals *(preparing Databricks Data Engineering Associate)* |
 
 ---
 
@@ -231,8 +285,14 @@ Recent engineering graduate in Knowledge Engineering and Data Science, passionat
 | Language | Level |
 |---|---|
 | Arabic | Native |
-| French | C1 — Advanced |
-| English | B2 — Professional |
+| French | Professional |
+| English | Professional |
+
+---
+
+## 🎯 Interests
+
+AI-native applications · AI agents · Backend engineering · Full-stack development · Data systems · Developer productivity
 
 ---
 
@@ -246,6 +306,6 @@ Recent engineering graduate in Knowledge Engineering and Data Science, passionat
 ---
 
 <div align="center">
-  <strong>Open to opportunities in Data Engineering · Software Engineering · Cloud Data Solutions · AI Integration</strong><br/>
-  <a href="mailto:hamzabouali322@gmail.com">hamzabouali322@gmail.com</a> 
+  <strong>Data Engineering · AI Engineering · Backend & Full-Stack · Cloud Data Solutions</strong><br/>
+  <a href="mailto:hamzabouali322@gmail.com">hamzabouali322@gmail.com</a>
 </div>
